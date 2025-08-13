@@ -1,0 +1,29 @@
+{
+  "canisters": {
+    "ic-assets-headers-backend": {
+      "declarations": {
+        "node_compatibility": true
+      },
+      "main": "src/ic-assets-headers-backend/main.mo",
+      "type": "motoko"
+    },
+    "ic-assets-headers-frontend": {
+      "dependencies": [
+        "ic-assets-headers-backend"
+      ],
+      "source": [
+        "src/ic-assets-headers-frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "ic-assets-headers-frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
